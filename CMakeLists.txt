@@ -27,5 +27,13 @@ target_link_libraries(MYCHRISTMASTXUI1 PRIVATE
 target_link_libraries(MYCHRISTMASTXUI2 PRIVATE
         ftxui::ftxui
 )
+add_executable(MTOPALT
+        FTXUIBTOP.cpp
+)
+
+target_link_libraries(MTOPALT PRIVATE
+            ftxui::ftxui
+)
+
 
 
