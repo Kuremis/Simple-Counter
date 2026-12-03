@@ -1,2 +1,1 @@
-# Simple-Counter
-# Simple-Counter
+Simple counter, made on c++ language and ftxui library
